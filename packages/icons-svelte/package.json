@@ -1,6 +1,6 @@
 {
   "name": "@tabler/icons-svelte",
-  "version": "3.58.0",
+  "version": "3.59.0",
   "license": "MIT",
   "author": "codecalm",
   "description": "A set of free MIT-licensed high-quality SVG icons for you to use in your web projects.",
@@ -68,8 +68,8 @@
     "@types/node": "catalog:",
     "@tsconfig/svelte": "^5.0.9",
     "svelte": "^4.2.20",
-    "svelte-check": "^4.7.8",
-    "svelte-preprocess": "^6.0.5",
+    "svelte-check": "^4.7.9",
+    "svelte-preprocess": "^6.0.6",
     "vite": "catalog:"
   },
   "peerDependencies": {

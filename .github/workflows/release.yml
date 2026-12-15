@@ -18,6 +18,8 @@ jobs:
       contents: write
       pull-requests: write
       id-token: write
+    outputs:
+      pr-number: ${{ steps.changesets.outputs.pr-number }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -69,15 +71,17 @@ jobs:
       # the earlier attempt are restored instead of being rebuilt. Only attempts
       # of the same commit are restored, the version bump of a new release
       # changes the inputs of every package anyway. Skipped while changesets are
-      # pending, the packages are built only when they are published.
+      # pending, the packages are built only when they are published. The key
+      # must not start with `<os>-turbo-`, the prefix the Build workflow restores
+      # by: this cache holds a build of all icons, which is useless there.
       - uses: actions/cache/restore@v6
         name: Restore turbo cache
         if: hashFiles('.changeset/*.md', '!.changeset/README.md') == ''
         with:
           path: .turbo/cache
-          key: ${{ runner.os }}-turbo-release-${{ github.sha }}-${{ github.run_attempt }}
+          key: ${{ runner.os }}-release-turbo-${{ github.sha }}-${{ github.run_attempt }}
           restore-keys: |
-            ${{ runner.os }}-turbo-release-${{ github.sha }}-
+            ${{ runner.os }}-release-turbo-${{ github.sha }}-
 
       - name: Create release pull request or publish
         id: changesets
@@ -103,7 +107,7 @@ jobs:
         if: ${{ !cancelled() && steps.changesets.outputs.has-changesets == 'false' }}
         with:
           path: .turbo/cache
-          key: ${{ runner.os }}-turbo-release-${{ github.sha }}-${{ github.run_attempt }}
+          key: ${{ runner.os }}-release-turbo-${{ github.sha }}-${{ github.run_attempt }}
 
       # Changesets describes every package separately, while GitHub gets a single
       # release for all of them. The description is replaced with a preview of
@@ -163,3 +167,21 @@ jobs:
       - name: Wait for the packages on npm
         if: ${{ !cancelled() && steps.changesets.outputs.has-changesets == 'false' }}
         run: node ./.build/release-wait.mjs
+
+  # The release pull request is pushed with GITHUB_TOKEN, and pushes made with
+  # that token do not start `pull_request` workflows: the runs wait for a manual
+  # approval, so the pull request used to be merged without CI. A
+  # `workflow_dispatch` is the exception, so the Build workflow is started on
+  # the release branch from here. Its check is attached to the head commit of
+  # the branch and shows up in the pull request.
+  check-release-pull-request:
+    needs: release
+    if: needs.release.outputs.pr-number != ''
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Run the Build workflow on the release branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run build.yml --repo "$GITHUB_REPOSITORY" --ref changeset-release/main

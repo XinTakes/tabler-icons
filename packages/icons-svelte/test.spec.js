@@ -1,6 +1,8 @@
 import { describe, it, expect, afterEach } from 'vitest';
 import { render, cleanup } from '@testing-library/svelte';
 import { IconAccessible, IconAccessibleFilled } from './src/tabler-icons-svelte';
+import IconCodeAsterisk from './src/icons/code-asterisk.svelte';
+import IconCodeAsterix from './src/icons/code-asterix.svelte';
 
 describe('Svelte Icon component', () => {
   afterEach(() => cleanup());
@@ -47,6 +49,8 @@ describe('Svelte Icon component', () => {
 
     expect(svg.getAttribute('width')).toBe('48');
     expect(svg.getAttribute('stroke')).toBe('red');
+    // what `currentColor` resolves to in the nodes that use it as their fill
+    expect(svg.getAttribute('color')).toBe('red');
     expect(svg.getAttribute('stroke-width')).toBe('4');
   });
 
@@ -61,6 +65,8 @@ describe('Svelte Icon component', () => {
 
     expect(svg.getAttribute('width')).toBe('48');
     expect(svg.getAttribute('fill')).toBe('red');
+    // what `currentColor` resolves to in the nodes that use it as their fill
+    expect(svg.getAttribute('color')).toBe('red');
     expect(svg.getAttribute('stroke')).toBe('none');
     expect(svg.getAttribute('stroke-width')).toBe(null);
   });
@@ -89,5 +95,14 @@ describe('Svelte Icon component', () => {
         </path>
       </svg>
     `);
+  });
+
+  it('should render the renamed icon from the module of an alias', () => {
+    const alias = render(IconCodeAsterix).container.innerHTML;
+    cleanup();
+    const icon = render(IconCodeAsterisk).container.innerHTML;
+
+    expect(alias).toContain('tabler-icon-code-asterisk');
+    expect(alias).toBe(icon);
   });
 });

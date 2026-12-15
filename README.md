@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  A set of <!--icons-count-->6952<!--/icons-count--> free, MIT-licensed, high-quality SVG icons for your web projects. Each icon is designed on a 24x24 grid with a 2px stroke.
+  A set of <!--icons-count-->6991<!--/icons-count--> free, MIT-licensed, high-quality SVG icons for your web projects. Each icon is designed on a 24x24 grid with a 2px stroke.
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 ## Preview
 
-### Outline version (<!--icons-count-outline-->5579<!--/icons-count-outline--> icons)
+### Outline version (<!--icons-count-outline-->5618<!--/icons-count-outline--> icons)
 
 <p align="center">
   <picture>
@@ -351,7 +351,7 @@ The following packages are maintained by the community and are not part of this 
 
 ## Contributing
 
-Bug reports and icon requests are welcome in the [issue tracker](https://github.com/tabler/tabler-icons/issues). To add an icon or change a package, read the [contributing guide](https://github.com/tabler/tabler-icons/blob/main/CONTRIBUTING.md). Every release is listed in the [changelog](https://tabler.io/icons/changelog).
+Bug reports and icon requests are welcome in the [issue tracker](https://github.com/tabler/tabler-icons/issues). To add an icon or change a package, read the [contributing guide](https://github.com/tabler/tabler-icons/blob/main/CONTRIBUTING.md). Every release is listed in the [changelog](https://tabler.io/icons/changelog). Please follow the [Code of Conduct](https://github.com/tabler/tabler-icons/blob/main/.github/CODE_OF_CONDUCT.md) in all project spaces.
 
 ## License
 
