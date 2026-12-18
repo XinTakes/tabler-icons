@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  A set of <!--icons-count-->6991<!--/icons-count--> free, MIT-licensed, high-quality SVG icons for your web projects. Each icon is designed on a 24x24 grid with a 2px stroke.
+  A set of <!--icons-count-->7009<!--/icons-count--> free, MIT-licensed, high-quality SVG icons for your web projects. Each icon is designed on a 24x24 grid with a 2px stroke.
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 ## Preview
 
-### Outline version (<!--icons-count-outline-->5618<!--/icons-count-outline--> icons)
+### Outline version (<!--icons-count-outline-->5636<!--/icons-count-outline--> icons)
 
 <p align="center">
   <picture>
@@ -156,9 +156,12 @@ Install [`@tabler/icons-webfont`](https://www.npmjs.com/package/@tabler/icons-we
 
 | Stylesheet | Icons | Stroke width |
 | --- | --- | --- |
-| `tabler-icons.css` | Outline | 2 |
-| `tabler-icons-300.css` | Outline | 1.5 |
-| `tabler-icons-200.css` | Outline | 1 |
+| `tabler-icons.css` | Outline and filled | 2 |
+| `tabler-icons-300.css` | Outline and filled | 1.5 |
+| `tabler-icons-200.css` | Outline and filled | 1 |
+| `tabler-icons-outline.css` | Outline | 2 |
+| `tabler-icons-300-outline.css` | Outline | 1.5 |
+| `tabler-icons-200-outline.css` | Outline | 1 |
 | `tabler-icons-filled.css` | Filled | – |
 
 Minified variants with the `.min.css` suffix and SCSS sources are included as well.
@@ -171,6 +174,12 @@ Use an icon with the `ti` base class and the `ti-{name}` modifier:
 
 ```html
 <i class="ti ti-brand-tabler"></i>
+```
+
+In the stylesheets with both styles, filled icons have the `-filled` suffix:
+
+```html
+<i class="ti ti-heart-filled"></i>
 ```
 
 In CSS, use the icon's unicode value. In SCSS, use the generated variable:
