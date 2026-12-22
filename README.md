@@ -1,11 +1,17 @@
 # Tabler Icons
 
 <p align="center">
-  <a href="https://tabler.io/icons?ref=tabler-icons-readme"><img src="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-core.png" alt="Tabler Icons" width="838"></a>
+  <a href="https://tabler.io/icons?ref=tabler-icons-readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-core-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-core.png">
+      <img src="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-core.png" alt="Tabler Icons" width="838">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  A set of <!--icons-count-->7009<!--/icons-count--> free, MIT-licensed, high-quality SVG icons for your web projects. Each icon is designed on a 24x24 grid with a 2px stroke.
+  A set of <!--icons-count-->7027<!--/icons-count--> free, MIT-licensed, high-quality SVG icons for your web projects. Each icon is designed on a 24x24 grid with a 2px stroke.
 </p>
 
 <p align="center">
@@ -28,7 +34,7 @@
 
 ## Preview
 
-### Outline version (<!--icons-count-outline-->5636<!--/icons-count-outline--> icons)
+### Outline version (<!--icons-count-outline-->5654<!--/icons-count-outline--> icons)
 
 <p align="center">
   <picture>

@@ -1,11 +1,17 @@
 # Tabler Icons PDF
 
 <p align="center">
-  <a href="https://tabler.io/icons?ref=tabler-icons-readme"><img src="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-package-pdf.png" alt="Tabler Icons" width="838"></a>
+  <a href="https://tabler.io/icons?ref=tabler-icons-readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-package-pdf-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-package-pdf.png">
+      <img src="https://raw.githubusercontent.com/tabler/tabler-icons/main/.github/packages/og-package-pdf.png" alt="Tabler Icons" width="838">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  All <!--icons-count-->7009<!--/icons-count--> Tabler Icons as PDF files.
+  All <!--icons-count-->7027<!--/icons-count--> Tabler Icons as PDF files.
 </p>
 
 <p align="center">
