@@ -1,6 +1,6 @@
 {
   "name": "@tabler/icons-webfont",
-  "version": "3.62.0",
+  "version": "3.63.0",
   "description": "Free, MIT-licensed Tabler Icons as an icon font with CSS and SCSS files.",
   "homepage": "https://tabler.io/icons",
   "bugs": {
@@ -51,7 +51,7 @@
   },
   "devDependencies": {
     "eta": "^4.6.1",
-    "glob": "^14.0.6",
+    "glob": "^15.0.9",
     "svg2ttf": "^6.1.0",
     "svgicons2svgfont": "^16.0.0",
     "ttf2woff": "^3.0.0",

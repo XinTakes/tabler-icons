@@ -1,6 +1,6 @@
 {
   "name": "@tabler/icons-vue",
-  "version": "3.62.0",
+  "version": "3.63.0",
   "license": "MIT",
   "author": "codecalm",
   "description": "Free, MIT-licensed Tabler Icons as Vue 3 components.",
@@ -74,10 +74,11 @@
   },
   "devDependencies": {
     "@testing-library/vue": "^8.1.0",
-    "@vitejs/plugin-vue": "^6.1.1",
-    "@vue/compiler-sfc": "^3.5.47",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vue/compiler-sfc": "^3.5.48",
     "@vue/test-utils": "2.6.0",
-    "vue": "^3.5.46"
+    "typescript": "catalog:",
+    "vue": "^3.5.48"
   },
   "optionalDependencies": {}
 }
