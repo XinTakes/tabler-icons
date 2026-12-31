@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  All <!--icons-count-->7096<!--/icons-count--> Tabler Icons as React components.
+  All <!--icons-count-->7114<!--/icons-count--> Tabler Icons as React components.
 </p>
 
 <p align="center">
@@ -96,6 +96,17 @@ import dynamicImports from '@tabler/icons-react/dynamic-imports';
 import iconsList from '@tabler/icons-react/icons-list';
 
 const { default: IconArrowLeft } = await dynamicImports['arrow-left']();
+```
+
+Avoid `import('@tabler/icons-react')` with a name that is only known at runtime. The bundler cannot tell which icon you need, so the browser downloads all of them.
+
+The loader map has an entry for every icon, which adds about 300 kB (gzipped) to a Vite production build. If you only need a known set of icons, write a smaller map yourself:
+
+```js
+const icons = {
+  home: () => import('@tabler/icons-react/icons/IconHome'),
+  user: () => import('@tabler/icons-react/icons/IconUser'),
+};
 ```
 
 ### Accessibility
